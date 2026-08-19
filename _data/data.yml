@@ -10,8 +10,7 @@ sidebar:
   # Profile information
   name: Aaron Jones
   tagline: Student
-  # Need to figure out how to add a photo. 
-  #avatar: profile_pic_100.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  avatar: profile_pic_100.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
   email: ajones061392@yahoo.com
