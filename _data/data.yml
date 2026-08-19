@@ -10,7 +10,7 @@ sidebar:
   # Profile information
   name: Aaron Jones
   tagline: Student
-  avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  avatar: profile_pic.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
   email: ajones061392@yahoo.com
@@ -64,12 +64,7 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    Summarise your career here lorem ipsum dolor sit amet, consectetuer
-    adipiscing elit. You can [download this free resume/CV template here]().
-    Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
-    penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-    Donec quam felis, ultricies nec, pellentesque eu.
-    Second paragraph if required.
+    I am a highly motivated and dedicated student pursuing a degree in Computer Science. I have a strong passion for technology and programming, and I am eager to apply my skills and knowledge in real-world projects. I am a quick learner, adaptable, and thrive in collaborative environments. My goal is to contribute to innovative solutions and make a positive impact in the field of computer science.
 education:
   title: Education
   info:
@@ -77,37 +72,25 @@ education:
     university: California State University, Long Beach
     time: 2026 - 2028
     details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+      Pursuing a Master of Science in Computer Science at California State University, Long Beach. My coursework focuses on advanced topics in computer science, including algorithms, data structures, machine learning, and software engineering. I am actively involved in research projects and aim to contribute to the field through innovative solutions and applications.
+        - AI Development
+        - Cybersecurity
 
   - degree: BSc in Computer Science
     university: California State University, Long Beach
     time: 2026 - 2028
     details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+      Pursuing a Bachelor of Science in Computer Science at California State University, Long Beach. My studies encompass a wide range of computer science topics, including programming languages, database management, and software development. I am committed to gaining practical experience through internships and collaborative projects.
+        - Software Development
+        - Database Management
 
   - degree: AS in Computer Science and AS in Mathematics
     university: Long Beach City College
     time: 2026
     details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+      Completed an Associate of Science in Computer Science and an Associate of Science in Mathematics at Long Beach City College. My coursework included foundational topics in computer science, programming, and mathematics, providing a strong base for further studies in the field.
+        - Programming Fundamentals
+        - Mathematical Analysis
 
 experiences:
   title: Experiences
@@ -131,161 +114,145 @@ experiences:
       Also worked as a cashier and handled cash transactions accurately. Assisted in training new employees and ensured compliance with company policies and procedures.
         - Customer Service
         - Inventory Management
-  - role: UI Developer
-    time: 2012 - 2014
-    company: Amazon, London
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
+
 
 certifications:
   title: Certifications
   list:
-  - name: CV Builder
-    start: 2020
-    end: 2021
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.google.com
-    credentialname: Google
+  - name: Cybersecurity Awareness
+    start: 2026
+    end: 2026
+    organization: Long Beach City College
+    #credentialid: 111-222
+    #credentialurl: www.google.com
+    credentialname: Cybersecurity Awareness
     details: |
-      Details about cert. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-      Second paragraph. Sed eleifend enim ante, vitae efficitur purus
-      fringilla vel. Ut euismod, sem sed vulputate venenatis,
-      justo diam viverra velit, sed rhoncus leo leo eu justo.
-      Suspendisse placerat risus ante, sed porta nisi blandit at.
-  - name: Git learning
-    start: 2019
-    end:
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.github.com
-    credentialname: Github
+      This certification demonstrates a strong understanding 
+      of cybersecurity principles and best practices. 
+      It covers topics such as network security, data 
+      protection, and threat mitigation. 
+      The certification is recognized by industry 
+      professionals and showcases a commitment to 
+      maintaining a secure digital environment.
+  - name: Sexual Harassment Prevention Training
+    start: 2026 
+    end: 2026
+    organization: Long Beach City College
+    #credentialid: 111-222
+    #credentialurl: www.github.com
+    credentialname: Sexual Harassment Prevention Training
     details: |
-      Older certification. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
+      This certification demonstrates a commitment to 
+      creating a safe and respectful workplace environment. 
+      It covers topics such as recognizing and preventing 
+      sexual harassment, understanding legal obligations, 
+      and promoting a culture of respect and inclusion. 
+      The certification is recognized by industry 
+      professionals and showcases a dedication to 
+      maintaining a positive work environment.
 
-projects:
-  title: Projects
-  intro: >
-    I have worked on a variety of side projects that showcase my technical skills and creativity. These projects demonstrate my ability to design and develop responsive, user-focused solutions across different domains and technologies.
-  assignments:
-  - title: Velocity
-    link: "#hook"
-    tagline: "A responsive website template designed to help startups promote, market and sell their products."
+#projects:
+#  title: Projects
+#  intro: >
+#    I have worked on a variety of side projects that showcase my technical skills and creativity. These projects demonstrate my ability to design and develop responsive, user-focused solutions across different domains and technologies.
+#  assignments:
+#  - title: Velocity
+#    link: "#hook"
+#    tagline: "A responsive website template designed to help startups promote, market and sell their products."
+#
+#  - title: DevStudio
+#    link: "#"
+#    tagline: "A responsive website template designed to help web developers/designers market their services."
+#
+#  - title: Tempo
+#    link: "#"
+#    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+#
+#  - title: Atom
+#    link: "#"
+#    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+#
+#  - title: Delta
+#    link: "#"
+#    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+#
+#oss:
+#  title: OSS Contributions
+#  intro: >
+#    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+#  contributions:
+#  - title: Tempo
+#    link: "#"
+#    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+#
+#  - title: Atom
+#    link: "#"
+#    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+#
+#  - title: Delta
+#    link: "#"
+#    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
 
-  - title: DevStudio
-    link: "#"
-    tagline: "A responsive website template designed to help web developers/designers market their services."
+#publications:
+#  title: Publications
+#  intro: |
+#    You can list your publications in this section. Lorem ipsum dolor sit
+#    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
+#    bibendum fringilla a eu lectus.
+#  papers:
+#  - title: The Art of Computer Programming
+#    link: "#"
+#    authors: Donald E. Knuth
+#    conference: Addison-Wesley, 1968
+#
+#  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
+#    link: "#"
+#    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
+#    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
+#
+#  - title: A syntax directed compiler for Algol 60
+#    link: "#"
+#    authors: Edgar T. Irons
+#    conference: "Comm. ACM 4 (1961), 51–55"
 
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-oss:
-  title: OSS Contributions
-  intro: >
-    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  contributions:
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-publications:
-  title: Publications
-  intro: |
-    You can list your publications in this section. Lorem ipsum dolor sit
-    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-    bibendum fringilla a eu lectus.
-  papers:
-  - title: The Art of Computer Programming
-    link: "#"
-    authors: Donald E. Knuth
-    conference: Addison-Wesley, 1968
-
-  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-    link: "#"
-    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-
-  - title: A syntax directed compiler for Algol 60
-    link: "#"
-    authors: Edgar T. Irons
-    conference: "Comm. ACM 4 (1961), 51–55"
-
-recommendations:
-  title: Recommendations
-  list:
-  - person: Yareli Perez
-    email: perezyareli@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      Alan Doe is a super employee!
-  - person: Lara Henderson
-    email: larah@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      I would like to work with Alan Doe again!
-
-      He is a great employee!
+#recommendations:
+#  title: Recommendations
+#  list:
+#  - person: Yareli Perez
+#    email: perezyareli@example.com
+#    phone: 012 345 6789
+#    role: General Director at example.com
+#    recommendation: |
+#      Alan Doe is a super employee!
+#  - person: Lara Henderson
+#    email: larah@example.com
+#    phone: 012 345 6789
+#    role: General Director at example.com
+#    recommendation: |
+#      I would like to work with Alan Doe again!
+#
+#      He is a great employee!
 
 skills:
   title: Skills &amp; Proficiency
 
   toolset:
-  - name: Python & Django
+  - name: Java
     level: 98%
 
   - name: Javascript & jQuery
     level: 98%
 
-  - name: Angular
+  - name: C
     level: 98%
 
-  - name: HTML5 & CSS
+  - name: C++
     level: 95%
 
-  - name: Ruby on Rails
+  - name: HTML5 & CSS
     level: 85%
 
-  - name: Sketch & Photoshop
+  - name: Assembly
     level: 60%
 
 footer: >
