@@ -54,7 +54,7 @@ sidebar:
 
 
     - item: Mathematics
-      link:
+      link: 
 
 
     - item: Cooking
@@ -95,16 +95,7 @@ education:
 experiences:
   title: Experiences
   info:
-  - role: Sales Associate 
-    time: 2019 - 2020
-    company: 7 Eleven, South El Monte, CA
-    details: |
-      Worked as a sales associate at 7 Eleven. Helped customers with their purchases and maintained the store. 
-      Helped with inventory management and restocking shelves. Provided excellent customer service and ensured a clean and organized store environment.
-      Also worked as a cashier and handled cash transactions accurately. Assisted in training new employees and ensured compliance with company policies and procedures.
-      
-        - Customer Service
-        - Inventory Management
+  
   - role: Sales Associate
     time: 2025 - Current
     company: 7 Eleven, Long Beach, CA
